@@ -1,0 +1,8 @@
+2025-11-09 07:07:40,794 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-11-09 07:07:40,903 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'set']
+2025-11-09 07:07:40,906 DEBUG    root            Running [gcloud.config.set] with arguments: [SECTION/PROPERTY: "dataproc/region", VALUE: "us-central1"]
+2025-11-09 07:07:40,907 INFO     ___FILE_ONLY___ Updated property [dataproc/region].
+
+2025-11-09 07:07:40,908 DEBUG    root            Chosen display Format:default
+2025-11-09 07:07:40,909 INFO     root            Display format: "default"
+2025-11-09 07:07:40,915 DEBUG    root            SDK update checks are disabled.

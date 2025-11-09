@@ -1,0 +1,10 @@
+2025-11-09 07:09:37,641 DEBUG    root            Loaded Command Group: ['gcloud', 'projects']
+2025-11-09 07:09:37,654 DEBUG    root            Loaded Command Group: ['gcloud', 'projects', 'describe']
+2025-11-09 07:09:37,658 DEBUG    root            Running [gcloud.projects.describe] with arguments: [--format: "value(projectNumber)", PROJECT_ID_OR_NUMBER: "warm-access-473514-i7"]
+2025-11-09 07:09:37,735 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudresourcemanager.googleapis.com:443
+2025-11-09 07:09:37,784 DEBUG    urllib3.connectionpool https://cloudresourcemanager.googleapis.com:443 "GET /v1/projects/warm-access-473514-i7?alt=json HTTP/11" 200 None
+2025-11-09 07:09:37,786 DEBUG    root            Chosen display Format:default value(projectNumber)
+2025-11-09 07:09:37,787 INFO     root            Display format: "default value(projectNumber)"
+2025-11-09 07:09:37,855 INFO     ___FILE_ONLY___ 418625495185
+
+2025-11-09 07:09:37,870 DEBUG    root            SDK update checks are disabled.
